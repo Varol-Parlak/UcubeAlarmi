@@ -7,9 +7,9 @@ from email.mime.image import MIMEImage
 
 counter = 0
 sent = False
-password = "plkn mhnl febb gacp"
-from_email = "pvarolyilmaz@gmail.com"
-to_email = "tolgacaner710@gmail.com"
+password = "**** **** **** ****"
+from_email = "********@gmail.com"
+to_email = "******@gmail.com"
 
 server = smtplib.SMTP(host="smtp.gmail.com", port=587)
 server.starttls()
@@ -71,3 +71,4 @@ while True:
 
 cap.release()
 cv.destroyAllWindows()
+
